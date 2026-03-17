@@ -10,7 +10,7 @@ Quais estados e marcas possuem maior representatividade no faturamento?
 
 Qual o comportamento de tráfego dos usuários durante a semana para otimização de anúncios?
 
-### Tecnologias Utilizadas
+### Ferramentas utilizadas
 
 Banco de Dados: PostgreSQL
 
